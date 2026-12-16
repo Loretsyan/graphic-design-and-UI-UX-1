@@ -6,3 +6,5 @@ UX (User Experience) refers to the user's experience while interacting with a pr
 
 The main difference: UI is how a product looks, while UX is how it works and the experience it provides. A good product is created when the two work together.
 https://www.figma.com/proto/TxlDhFZNpo31oKdWyRTjex/Aument?node-id=5-2
+https://www.figma.com/design/iWmqiVo01RUJmdmGUmVryn/Nat-Geo-Wild-UI-UX-Web-Design--Community-?node-id=0-1&p=f&t=18pXBTFhfqjmj9yp-0
+https://www.figma.com/design/2JZVCU2jmhIuPZkR1OVqIC/iPhone-14-Pro-Mockups--Community-?t=18pXBTFhfqjmj9yp-0
